@@ -1,0 +1,39 @@
+{
+  "base_clean_loans": 52000,
+  "base_clean_payments": 517870,
+  "missing_branch_month": {
+    "branch_id": "BR-MP-03",
+    "branch_name": "Jabalpur Wright Town",
+    "month": "2025-08",
+    "description": "All repayment transactions omitted for BR-MP-03 in 2025-08 due to simulated CBS batch outage."
+  },
+  "paise_unit_rows": {
+    "source_system": "UPI_GATEWAY_BATCH",
+    "count": 81459,
+    "description": "Repayment amounts exported in paise (100x INR) with amount_unit='PAISE'."
+  },
+  "loans_injected": {
+    "exact_duplicate_rows": 120,
+    "duplicate_loan_ids": 35,
+    "negative_loan_amount": 12,
+    "negative_outstanding_principal": 15,
+    "invalid_disbursement_date": 18,
+    "null_branch_id_repairable": 15,
+    "null_borrower_segment_repairable": 30,
+    "instalments_paid_gt_due": 8,
+    "null_loan_id": 10,
+    "total_raw_loan_rows": 52218
+  },
+  "repayments_injected": {
+    "exact_duplicate_rows": 250,
+    "duplicate_payment_ids": 40,
+    "negative_payment_amount": 45,
+    "zero_payment_amount": 15,
+    "invalid_payment_date": 24,
+    "null_payment_channel": 55,
+    "null_payment_id": 12,
+    "paise_explicitly_flagged": 81459,
+    "paise_mislabelled_as_inr_subtle": 25,
+    "total_raw_payment_rows": 518311
+  }
+}
